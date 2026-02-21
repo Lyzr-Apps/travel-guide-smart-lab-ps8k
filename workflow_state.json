@@ -1,0 +1,30 @@
+{
+  "agents": {
+    "conversation_agent": {
+      "agent_id": "69996845a4f57aa46126cce6",
+      "name": "Travel Conversation Agent",
+      "type": "independent"
+    },
+    "quotation_manager": {
+      "agent_id": "69996844a4f57aa46126cce4",
+      "name": "Travel Quotation Manager",
+      "type": "manager",
+      "file_output": true
+    },
+    "destination_agent": {
+      "agent_id": "6999682272a2e3b0eaab98b3",
+      "name": "Destination & Attractions Agent",
+      "type": "sub-agent"
+    },
+    "transport_food_agent": {
+      "agent_id": "69996822deebc613f1586634",
+      "name": "Transport & Food Agent",
+      "type": "sub-agent"
+    },
+    "hotel_agent": {
+      "agent_id": "699968222361782dde9da3da",
+      "name": "Hotel & Booking Agent",
+      "type": "sub-agent"
+    }
+  }
+}

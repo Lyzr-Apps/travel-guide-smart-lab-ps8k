@@ -1,0 +1,42 @@
+{
+  "agent_name": "Travel Conversation Agent",
+  "agent_id": "69996845a4f57aa46126cce6",
+  "description": "Conducts structured conversational flow asking users about destination, travel type, budget, duration, party size, interests, and accessibility needs. Collects and validates all inputs before quotation generation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "collected_data": {
+      "destination": "string",
+      "travel_type": "string",
+      "budget": "string",
+      "duration": "string",
+      "party_size": "string",
+      "interests": "string",
+      "accessibility_needs": "string"
+    },
+    "is_complete": "boolean",
+    "next_question": "string",
+    "quick_replies": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "sample string",
+    "collected_data": {
+      "destination": "sample string",
+      "travel_type": "sample string",
+      "budget": "sample string",
+      "duration": "sample string",
+      "party_size": "sample string",
+      "interests": "sample string",
+      "accessibility_needs": "sample string"
+    },
+    "is_complete": false,
+    "next_question": "sample string",
+    "quick_replies": [
+      "sample string"
+    ]
+  }
+}

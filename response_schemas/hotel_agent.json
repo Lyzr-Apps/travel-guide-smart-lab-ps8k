@@ -1,0 +1,34 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "hotel_recommendations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "star_rating": { "type": "string" },
+              "price_tier": { "type": "string" },
+              "price_per_night": { "type": "string" },
+              "amenities": { "type": "string" },
+              "accessibility_features": { "type": "string" },
+              "location_highlights": { "type": "string" },
+              "booking_suggestion": { "type": "string" }
+            },
+            "required": ["name", "star_rating", "price_tier", "price_per_night", "amenities", "accessibility_features", "location_highlights", "booking_suggestion"],
+            "additionalProperties": false
+          }
+        },
+        "best_areas_to_stay": { "type": "string" },
+        "booking_tips": { "type": "string" }
+      },
+      "required": ["hotel_recommendations", "best_areas_to_stay", "booking_tips"],
+      "additionalProperties": false
+    }
+  }
+}

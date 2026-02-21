@@ -1,0 +1,56 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "transport_to_destination": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "mode": { "type": "string" },
+              "details": { "type": "string" },
+              "estimated_cost": { "type": "string" }
+            },
+            "required": ["mode", "details", "estimated_cost"],
+            "additionalProperties": false
+          }
+        },
+        "local_transport": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "mode": { "type": "string" },
+              "details": { "type": "string" },
+              "estimated_cost": { "type": "string" }
+            },
+            "required": ["mode", "details", "estimated_cost"],
+            "additionalProperties": false
+          }
+        },
+        "must_try_foods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "dish_name": { "type": "string" },
+              "description": { "type": "string" },
+              "cuisine_type": { "type": "string" },
+              "restaurant_suggestion": { "type": "string" },
+              "price_range": { "type": "string" }
+            },
+            "required": ["dish_name", "description", "cuisine_type", "restaurant_suggestion", "price_range"],
+            "additionalProperties": false
+          }
+        },
+        "food_tips": { "type": "string" }
+      },
+      "required": ["transport_to_destination", "local_transport", "must_try_foods", "food_tips"],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+    {"id": "conversation_agent", "type": "Agent", "label": "Travel Conversation Agent", "nodeCategory": "agent"},
+    {"id": "quotation_manager", "type": "Agent", "label": "Travel Quotation Manager", "nodeCategory": "agent"},
+    {"id": "destination_agent", "type": "Agent", "label": "Destination & Attractions Agent", "nodeCategory": "agent"},
+    {"id": "transport_food_agent", "type": "Agent", "label": "Transport & Food Agent", "nodeCategory": "agent"},
+    {"id": "hotel_agent", "type": "Agent", "label": "Hotel & Booking Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Travel Quotation", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "conversation_agent"},
+    {"source": "conversation_agent", "target": "quotation_manager"},
+    {"source": "quotation_manager", "target": "destination_agent"},
+    {"source": "quotation_manager", "target": "transport_food_agent"},
+    {"source": "quotation_manager", "target": "hotel_agent"},
+    {"source": "quotation_manager", "target": "output_node"}
+  ]
+}

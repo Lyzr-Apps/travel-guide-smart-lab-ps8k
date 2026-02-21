@@ -1,0 +1,36 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "destination_overview": { "type": "string" },
+        "climate_info": { "type": "string" },
+        "best_time_to_visit": { "type": "string" },
+        "cultural_highlights": { "type": "string" },
+        "must_visit_places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "description": { "type": "string" },
+              "entry_fee": { "type": "string" },
+              "tips": { "type": "string" }
+            },
+            "required": ["name", "description", "entry_fee", "tips"],
+            "additionalProperties": false
+          }
+        },
+        "hidden_gems": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["destination_overview", "climate_info", "best_time_to_visit", "cultural_highlights", "must_visit_places", "hidden_gems"],
+      "additionalProperties": false
+    }
+  }
+}

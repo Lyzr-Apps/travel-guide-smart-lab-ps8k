@@ -1,0 +1,118 @@
+{
+  "agent_name": "Travel Quotation Manager",
+  "agent_id": "69996844a4f57aa46126cce4",
+  "description": "Coordinates sub-agents to research destination details, transport, food, and hotels. Aggregates all findings into a unified, formatted travel quotation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "destination_overview": "string",
+    "climate_and_timing": "string",
+    "cultural_highlights": "string",
+    "must_visit_places": [
+      {
+        "name": "string",
+        "description": "string",
+        "entry_fee": "string",
+        "tips": "string"
+      }
+    ],
+    "transport_options": [
+      {
+        "mode": "string",
+        "details": "string",
+        "estimated_cost": "string"
+      }
+    ],
+    "local_transport": [
+      {
+        "mode": "string",
+        "details": "string",
+        "estimated_cost": "string"
+      }
+    ],
+    "must_try_foods": [
+      {
+        "dish_name": "string",
+        "description": "string",
+        "cuisine_type": "string",
+        "restaurant_suggestion": "string",
+        "price_range": "string"
+      }
+    ],
+    "hotel_recommendations": [
+      {
+        "name": "string",
+        "star_rating": "string",
+        "price_tier": "string",
+        "price_per_night": "string",
+        "amenities": "string",
+        "accessibility_features": "string",
+        "location_highlights": "string",
+        "booking_suggestion": "string"
+      }
+    ],
+    "booking_tips": "string",
+    "additional_recommendations": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "destination_overview": "sample string",
+    "climate_and_timing": "sample string",
+    "cultural_highlights": "sample string",
+    "must_visit_places": [
+      {
+        "name": "sample string",
+        "description": "sample string",
+        "entry_fee": "sample string",
+        "tips": "sample string"
+      }
+    ],
+    "transport_options": [
+      {
+        "mode": "sample string",
+        "details": "sample string",
+        "estimated_cost": "sample string"
+      }
+    ],
+    "local_transport": [
+      {
+        "mode": "sample string",
+        "details": "sample string",
+        "estimated_cost": "sample string"
+      }
+    ],
+    "must_try_foods": [
+      {
+        "dish_name": "sample string",
+        "description": "sample string",
+        "cuisine_type": "sample string",
+        "restaurant_suggestion": "sample string",
+        "price_range": "sample string"
+      }
+    ],
+    "hotel_recommendations": [
+      {
+        "name": "sample string",
+        "star_rating": "sample string",
+        "price_tier": "sample string",
+        "price_per_night": "sample string",
+        "amenities": "sample string",
+        "accessibility_features": "sample string",
+        "location_highlights": "sample string",
+        "booking_suggestion": "sample string"
+      }
+    ],
+    "booking_tips": "sample string",
+    "additional_recommendations": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

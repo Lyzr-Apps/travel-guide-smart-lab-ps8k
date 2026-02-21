@@ -1,0 +1,35 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "message": { "type": "string" },
+        "collected_data": {
+          "type": "object",
+          "properties": {
+            "destination": { "type": "string" },
+            "travel_type": { "type": "string" },
+            "budget": { "type": "string" },
+            "duration": { "type": "string" },
+            "party_size": { "type": "string" },
+            "interests": { "type": "string" },
+            "accessibility_needs": { "type": "string" }
+          },
+          "required": ["destination", "travel_type", "budget", "duration", "party_size", "interests", "accessibility_needs"],
+          "additionalProperties": false
+        },
+        "is_complete": { "type": "boolean" },
+        "next_question": { "type": "string" },
+        "quick_replies": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["message", "collected_data", "is_complete", "next_question", "quick_replies"],
+      "additionalProperties": false
+    }
+  }
+}

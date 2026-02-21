@@ -1,0 +1,93 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "executive_summary": { "type": "string" },
+        "destination_overview": { "type": "string" },
+        "climate_and_timing": { "type": "string" },
+        "cultural_highlights": { "type": "string" },
+        "must_visit_places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "description": { "type": "string" },
+              "entry_fee": { "type": "string" },
+              "tips": { "type": "string" }
+            },
+            "required": ["name", "description", "entry_fee", "tips"],
+            "additionalProperties": false
+          }
+        },
+        "transport_options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "mode": { "type": "string" },
+              "details": { "type": "string" },
+              "estimated_cost": { "type": "string" }
+            },
+            "required": ["mode", "details", "estimated_cost"],
+            "additionalProperties": false
+          }
+        },
+        "local_transport": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "mode": { "type": "string" },
+              "details": { "type": "string" },
+              "estimated_cost": { "type": "string" }
+            },
+            "required": ["mode", "details", "estimated_cost"],
+            "additionalProperties": false
+          }
+        },
+        "must_try_foods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "dish_name": { "type": "string" },
+              "description": { "type": "string" },
+              "cuisine_type": { "type": "string" },
+              "restaurant_suggestion": { "type": "string" },
+              "price_range": { "type": "string" }
+            },
+            "required": ["dish_name", "description", "cuisine_type", "restaurant_suggestion", "price_range"],
+            "additionalProperties": false
+          }
+        },
+        "hotel_recommendations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "star_rating": { "type": "string" },
+              "price_tier": { "type": "string" },
+              "price_per_night": { "type": "string" },
+              "amenities": { "type": "string" },
+              "accessibility_features": { "type": "string" },
+              "location_highlights": { "type": "string" },
+              "booking_suggestion": { "type": "string" }
+            },
+            "required": ["name", "star_rating", "price_tier", "price_per_night", "amenities", "accessibility_features", "location_highlights", "booking_suggestion"],
+            "additionalProperties": false
+          }
+        },
+        "booking_tips": { "type": "string" },
+        "additional_recommendations": { "type": "string" }
+      },
+      "required": ["executive_summary", "destination_overview", "climate_and_timing", "cultural_highlights", "must_visit_places", "transport_options", "local_transport", "must_try_foods", "hotel_recommendations", "booking_tips", "additional_recommendations"],
+      "additionalProperties": false
+    }
+  }
+}
